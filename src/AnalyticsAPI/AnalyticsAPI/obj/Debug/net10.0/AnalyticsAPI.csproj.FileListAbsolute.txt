@@ -1,0 +1,5 @@
+C:\DEProjects\ecommerce-data-platform\src\AnalyticsAPI\AnalyticsAPI\obj\Debug\net10.0\AnalyticsAPI.csproj.AssemblyReference.cache
+C:\DEProjects\ecommerce-data-platform\src\AnalyticsAPI\AnalyticsAPI\obj\Debug\net10.0\AnalyticsAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\DEProjects\ecommerce-data-platform\src\AnalyticsAPI\AnalyticsAPI\obj\Debug\net10.0\AnalyticsAPI.AssemblyInfoInputs.cache
+C:\DEProjects\ecommerce-data-platform\src\AnalyticsAPI\AnalyticsAPI\obj\Debug\net10.0\AnalyticsAPI.AssemblyInfo.cs
+C:\DEProjects\ecommerce-data-platform\src\AnalyticsAPI\AnalyticsAPI\obj\Debug\net10.0\AnalyticsAPI.csproj.CoreCompileInputs.cache

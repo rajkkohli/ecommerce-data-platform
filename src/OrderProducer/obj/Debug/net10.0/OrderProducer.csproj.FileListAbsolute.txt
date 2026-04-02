@@ -1,0 +1,5 @@
+C:\DEProjects\ecommerce-data-platform\src\OrderProducer\obj\Debug\net10.0\OrderProducer.csproj.AssemblyReference.cache
+C:\DEProjects\ecommerce-data-platform\src\OrderProducer\obj\Debug\net10.0\OrderProducer.GeneratedMSBuildEditorConfig.editorconfig
+C:\DEProjects\ecommerce-data-platform\src\OrderProducer\obj\Debug\net10.0\OrderProducer.AssemblyInfoInputs.cache
+C:\DEProjects\ecommerce-data-platform\src\OrderProducer\obj\Debug\net10.0\OrderProducer.AssemblyInfo.cs
+C:\DEProjects\ecommerce-data-platform\src\OrderProducer\obj\Debug\net10.0\OrderProducer.csproj.CoreCompileInputs.cache
